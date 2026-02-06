@@ -58,4 +58,11 @@ O sistema é baseado em uma **máquina de estados**, com dois modos principais:
 ## 🖥️ Simulação
 O projeto foi simulado utilizando o **SimulIDE**, com clock configurado em **16 MHz**, respeitando o mapeamento correto dos pinos do ATmega328P.
 
+---
+
+## Link para Demonstração
+[▶️ Assistir à demonstração do projeto no YouTube](https://youtu.be/_ANSv4BRU-Q?si=m8k2XDc28e9OJqug)
+
+
+
 

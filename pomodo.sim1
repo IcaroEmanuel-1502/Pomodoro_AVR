@@ -1,0 +1,57 @@
+<circuit version="1.1.0-SR1" rev="2005" stepSize="1000000" stepsPS="1000000" NLsteps="100000" reaStep="1000000" animate="0" >
+
+<item itemtype="MCU" CircId="mega328-50" mainComp="false" Show_id="true" Show_Val="false" Pos="72,-132" rotation="0" hflip="1" vflip="1" label="mega328-50" idLabPos="-6.54712,-20" labelrot="0" valLabPos="-16,20" valLabRot="0" Frequency="16 MHz" Program="../../../../../Documents/Atmel Studio/7.0/Blink/Blink/Debug/Blink.hex" Auto_Load="false" saveEepr="true" Logic_Symbol="false" Rst_enabled="false" Ext_Osc="false" Wdt_enabled="false" Clk_Out="false" MainMcu="true" SerialMon="-1" />
+
+<item itemtype="Push" CircId="Push-51" mainComp="false" Show_id="false" Show_Val="false" Pos="-44,-116" rotation="0" hflip="1" vflip="1" label="Push-51" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Norm_Close="false" Poles="1" />
+
+<item itemtype="Led" CircId="Led-53" mainComp="false" Show_id="true" Show_Val="false" Pos="4,-72" rotation="-180" hflip="1" vflip="1" label="VERDE" idLabPos="17.3308,24.8058" labelrot="540" valLabPos="-16,20" valLabRot="180" Color="Green" Grounded="false" Threshold="3.5 V" MaxCurrent="30 mA" Resistance="0.6 Ω" />
+
+<item itemtype="Led" CircId="Led-54" mainComp="false" Show_id="true" Show_Val="false" Pos="4,-44" rotation="-180" hflip="1" vflip="1" label="VERMELHO" idLabPos="28.0443,-11.501" labelrot="540" valLabPos="-16,20" valLabRot="360" Color="Red" Grounded="false" Threshold="1.8 V" MaxCurrent="30 mA" Resistance="0.6 Ω" />
+
+<item itemtype="Resistor" CircId="Resistor-55" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="-48,-72" rotation="0" hflip="1" vflip="1" label="Resistor-55" idLabPos="-16,-24" labelrot="0" valLabPos="-16,6" valLabRot="0" Resistance="220 Ω" />
+
+<item itemtype="Ground" CircId="Ground-56" mainComp="false" Show_id="false" Show_Val="false" Pos="-84,20" rotation="0" hflip="1" vflip="1" label="Ground-56" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Resistor" CircId="Resistor-57" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="-48,-44" rotation="0" hflip="1" vflip="1" label="Resistor-57" idLabPos="-16,-24" labelrot="0" valLabPos="-16,6" valLabRot="0" Resistance="220 Ω" />
+
+<item itemtype="AudioOut" CircId="AudioOut-66" mainComp="false" Show_id="false" Show_Val="false" Pos="180,-112" rotation="0" hflip="1" vflip="1" label="AudioOut-66" idLabPos="-20,-36" labelrot="0" valLabPos="-16,20" valLabRot="0" Buzzer="false" Impedance="8 Ω" Frequency="1 kHz" />
+
+<item itemtype="Ground" CircId="Ground-67" mainComp="false" Show_id="false" Show_Val="false" Pos="160,-36" rotation="0" hflip="1" vflip="1" label="Ground-67" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Resistor" CircId="Resistor-71" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="140,-60" rotation="-270" hflip="1" vflip="1" label="Resistor-71" idLabPos="-16,-24" labelrot="0" valLabPos="-16,6" valLabRot="0" Resistance="220 Ω" />
+
+<item itemtype="TextComponent" CircId="TextComponent-78" mainComp="false" Show_id="false" Show_Val="false" Pos="256,-160" rotation="0" hflip="1" vflip="1" label="Pomodoro" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="5 _px" Border="1 _px" Color="#ffffdc" Opacity="1" Font="Helvetica [Cronyx]" Font_Color="#000080" Font_Size="10 _px" Fixed_Width="false" Text="    POMODORO(ESTUDO EFICENTE)  " />
+
+<item itemtype="TextComponent" CircId="TextComponent-79" mainComp="false" Show_id="false" Show_Val="false" Pos="252,-120" rotation="0" hflip="1" vflip="1" label="TextComponent-79" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="5 _px" Border="1 _px" Color="#ffffdc" Opacity="1" Font="Helvetica [Cronyx]" Font_Color="#000080" Font_Size="10 _px" Fixed_Width="false" Text="Este sistema embarcado implementa a técnica&#xa;&#xa;Pomodoro utilizando um microcontrolador ATmega328P.&#xa;&#xa;O LED verde indica o período de estudo, enquanto &#xa;o LED vermelho piscando sinaliza o tempo de pausa.&#xa;&#xa;A transição entre os estados é acompanhada por um beep &#xa;curto gerado via PWM.&#xa;&#xa;Um botão externo permite reiniciar o ciclo a qualquer&#xa;momento." />
+
+<item itemtype="Node" CircId="Node-58" mainComp="false" Pos="-84,-40" />
+
+<item itemtype="Node" CircId="Node-59" mainComp="false" Pos="-84,-72" />
+
+<item itemtype="Connector" uid="Connector-142" startpinid="Resistor-55-rPin" endpinid="Led-53-rPin" pointList="-32,-72,-12,-72" />
+
+<item itemtype="Connector" uid="Connector-145" startpinid="Resistor-57-lPin" endpinid="Node-58-1" pointList="-64,-44,-84,-44,-84,-40" />
+
+<item itemtype="Connector" uid="Connector-147" startpinid="Node-58-2" endpinid="Ground-56-Gnd" pointList="-84,-40,-84,4" />
+
+<item itemtype="Connector" uid="Connector-148" startpinid="Push-51-pinP0" endpinid="Node-59-1" pointList="-60,-116,-84,-116,-84,-72" />
+
+<item itemtype="Connector" uid="Connector-149" startpinid="Resistor-55-lPin" endpinid="Node-59-0" pointList="-64,-72,-84,-72" />
+
+<item itemtype="Connector" uid="Connector-150" startpinid="Node-59-2" endpinid="Node-58-0" pointList="-84,-72,-84,-40" />
+
+<item itemtype="Connector" uid="Connector-151" startpinid="Led-54-lPin" endpinid="mega328-50-PORTB1" pointList="20,-44,20,12,124,12,124,-20,112,-20" />
+
+<item itemtype="Connector" uid="Connector-152" startpinid="Led-53-lPin" endpinid="mega328-50-PORTB0" pointList="20,-72,32,-72,32,-20,64,-20" />
+
+<item itemtype="Connector" uid="Connector-153" startpinid="Push-51-switch0pinN" endpinid="mega328-50-PORTD2" pointList="-28,-116,48,-116,48,-100,64,-100" />
+
+<item itemtype="Connector" uid="Connector-162" startpinid="Led-54-rPin" endpinid="Resistor-57-rPin" pointList="-12,-44,-32,-44" />
+
+<item itemtype="Connector" uid="Connector-164" startpinid="Ground-67-Gnd" endpinid="AudioOut-66-rPin" pointList="160,-52,160,-112,164,-112" />
+
+<item itemtype="Connector" uid="Connector-186" startpinid="AudioOut-66-lPin" endpinid="Resistor-71-lPin" pointList="164,-120,140,-120,140,-76" />
+
+<item itemtype="Connector" uid="Connector-198" startpinid="Resistor-71-rPin" endpinid="mega328-50-PORTB2" pointList="140,-44,140,-28,112,-28" />
+
+</circuit>
